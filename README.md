@@ -1,6 +1,6 @@
 $\mathcal{𖤐˚₊ 🪽 · Khonsus fist..}$
 -
-$\mathcal{There's no escaping Khonshu's wrath..‿ 🪷˚₊☥}$
+$\mathcal{Theres no escaping Khonshus wrath..‿ 🪷˚₊☥}$
 ![Alt text](https://file.garden/annuNBWFezuj-Z5C/moonie.png)
 
 <!--
