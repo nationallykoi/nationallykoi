@@ -1,6 +1,6 @@
-$\mathcal{𖤐˚₊ 🪽 · Haunted by the moon..}$
+$\mathcal{𖤐˚₊ 🪽 · Khonsus fist..}$
 -
-$\mathcal{Khonsus fist..‿ 🪷˚₊☥}$
+$\mathcal{There's no escaping Khonshu's wrath..‿ 🪷˚₊☥}$
 ![Alt text](https://file.garden/annuNBWFezuj-Z5C/moonie.png)
 
 <!--
