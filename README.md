@@ -1,6 +1,7 @@
-𖤐˚₊ 🪽 · Haunted by the moon..
+$\mathcal{𖤐˚₊ 🪽 · Haunted by the moon..
 ⠂⠐
-Khonsus first..‿ 🪷˚₊☥
+Khonsus fist..‿ 🪷˚₊☥}$
+
 ![Alt text](https://file.garden/annuNBWFezuj-Z5C/moonie.png)
 
 <!--
