@@ -1,6 +1,11 @@
 𖤐˚₊ 🪽 · ᴋʜᴏɴꜱᴜꜱ ꜰɪꜱᴛ..
 -
-ᴛʜᴇʀᴇꜱ ɴᴏ ᴇꜱᴄᴀᴘɪɴɢ ᴋʜᴏɴꜱᴜꜱ ᴡʀᴀᴛʜ..‿ 🪷˚₊☥
+![Alt text](https://file.garden/annuNBWFezuj-Z5C/music.png)
+
+
+
+
+
 ![Alt text](https://file.garden/annuNBWFezuj-Z5C/themoons.png)
 
 <!--
