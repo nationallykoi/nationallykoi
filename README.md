@@ -1,6 +1,6 @@
-$\mathcal{𖤐˚₊ 🪽 · Khonsus fist..}$
+𖤐˚₊ 🪽 · ᴋʜᴏɴꜱᴜꜱ ꜰɪꜱᴛ..
 -
-$\mathcal{Theres no escaping Khonshus wrath..‿ 🪷˚₊☥}$
+ᴛʜᴇʀᴇꜱ ɴᴏ ᴇꜱᴄᴀᴘɪɴɢ ᴋʜᴏɴꜱᴜꜱ ᴡʀᴀᴛʜ..‿ 🪷˚₊☥
 ![Alt text](https://file.garden/annuNBWFezuj-Z5C/themoons.png)
 
 <!--
